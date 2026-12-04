@@ -5,6 +5,10 @@ All notable changes to SplitFX will be documented in this file.
 The format is based on Keep a Changelog,
 and this project adheres to Semantic Versioning.
 
+## [1.0.6] - 2026-12-04
+### Fixed
+- Fixed easing value validation.
+
 ## [1.0.5] - 2026-09-28
 ### Added
 - Add ARIA attributes to improve accessibility for split text.

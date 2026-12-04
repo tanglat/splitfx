@@ -1,6 +1,6 @@
 {
     "name": "@tanglat/splitfx",
-    "version": "1.0.5",
+    "version": "1.0.6",
     "description": "JavaScript text animation plugin that splits text into characters and words and animates them.",
     "keywords": [
         "splitfx",
